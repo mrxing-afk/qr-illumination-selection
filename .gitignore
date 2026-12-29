@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+archive/
+release/
+paper/rendered/
+paper/templates/
+paper/*.docx
+paper/*.pdf
+paper/*checks.json
+results/demo/

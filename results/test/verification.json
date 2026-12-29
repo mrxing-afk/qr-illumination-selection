@@ -1,0 +1,20 @@
+{
+  "rows": 8640,
+  "images": 960,
+  "methods": 9,
+  "correct_counts": {
+    "raw": 702,
+    "gamma": 694,
+    "clahe": 678,
+    "sauvola": 753,
+    "global_norm": 717,
+    "local_norm": 721,
+    "proposed": 752,
+    "no_local": 761,
+    "no_guard": 735
+  },
+  "ground_truth_consistency": true,
+  "summary_consistency": true,
+  "source_matches_test": true,
+  "source_archive": "results\\test\\source_at_test.zip"
+}

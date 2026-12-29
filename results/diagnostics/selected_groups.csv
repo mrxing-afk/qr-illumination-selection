@@ -1,0 +1,5 @@
+﻿candidate,chosen,correct,avoidable_miss,all_failed
+raw,59,59,0,0
+global,120,108,0,12
+sauvola,346,284,15,47
+local,435,301,40,94

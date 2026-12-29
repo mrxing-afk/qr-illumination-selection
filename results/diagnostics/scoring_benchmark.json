@@ -1,0 +1,22 @@
+{
+  "score_exact_match_images": 1220,
+  "test_replay_matches": 960,
+  "test_correct": 752,
+  "unit": "ms for scoring four already generated candidates",
+  "dev": {
+    "images": 260,
+    "original_median_ms": 25.957,
+    "vectorized_median_ms": 2.1033999999999997,
+    "original_p95_ms": 50.940139999999985,
+    "vectorized_p95_ms": 2.9490799999999995,
+    "median_speedup": 12.340496339260246
+  },
+  "test": {
+    "images": 960,
+    "original_median_ms": 25.3395,
+    "vectorized_median_ms": 2.06445,
+    "original_p95_ms": 46.59403999999999,
+    "vectorized_p95_ms": 2.884115,
+    "median_speedup": 12.274213470900241
+  }
+}

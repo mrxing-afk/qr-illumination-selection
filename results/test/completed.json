@@ -1,0 +1,18 @@
+{
+  "stage": "test",
+  "time": "2026-12-19T12:59:09.142796",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "opencv": "4.11.0",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "source_sha256": {
+    "qrshadow\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "qrshadow\\analysis.py": "a6823ff6b27bf8632d2ae08e9f62b97c70668a48b727d4d7c1f8caf3d6c625d6",
+    "qrshadow\\data.py": "37e01d2c205512601b1f7e9d2841d9ce739682b75524df4893441a32f7ca9595",
+    "qrshadow\\experiment.py": "e5d0dbc9dd65b9e8428cacff39eb6b7b85fabc495c0b9e770727f0a4d475a4d3",
+    "qrshadow\\files.py": "ef87a18ddcba53abbce68e8243d036e4cfb5ad9a5e3c32dfc6d5eb1b991a573a",
+    "qrshadow\\methods.py": "33e789ef1202e85973037a21d559cbf8d002f8de2f715369a227ff9f5347a1fb",
+    "qrshadow\\structure.py": "bf26bb4dd2c49134d7b8f7372bb73e9053d6e4a6d1f4637dd7d1153dbb9cd32b"
+  }
+}

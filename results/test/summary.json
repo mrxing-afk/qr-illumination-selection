@@ -1,0 +1,756 @@
+{
+  "summary": [
+    {
+      "method": "raw",
+      "label": "直接解码",
+      "n": 960,
+      "success_rate": 0.73125,
+      "wrong_rate": 0.0,
+      "bpe": 0.27252895459836673,
+      "median_ms": 5.7286499977635685,
+      "median_pre_ms": 0.00790000194683671,
+      "ci_low": 0.7020572916666666,
+      "ci_high": 0.7604166666666666
+    },
+    {
+      "method": "gamma",
+      "label": "Gamma",
+      "n": 960,
+      "success_rate": 0.7229166666666667,
+      "wrong_rate": 0.0,
+      "bpe": 0.24388148098141266,
+      "median_ms": 6.013349997374462,
+      "median_pre_ms": 0.4638999998860527,
+      "ci_low": 0.6916666666666667,
+      "ci_high": 0.753125
+    },
+    {
+      "method": "clahe",
+      "label": "CLAHE",
+      "n": 960,
+      "success_rate": 0.70625,
+      "wrong_rate": 0.0,
+      "bpe": 0.24570165815529257,
+      "median_ms": 5.9008000025642104,
+      "median_pre_ms": 0.19950000205426477,
+      "ci_low": 0.6708333333333333,
+      "ci_high": 0.7427083333333333
+    },
+    {
+      "method": "sauvola",
+      "label": "Sauvola",
+      "n": 960,
+      "success_rate": 0.784375,
+      "wrong_rate": 0.0,
+      "bpe": 0.010277774440460519,
+      "median_ms": 6.033650002791546,
+      "median_pre_ms": 0.4069500027981121,
+      "ci_low": 0.7697916666666667,
+      "ci_high": 0.7989583333333333
+    },
+    {
+      "method": "global_norm",
+      "label": "全局归一化",
+      "n": 960,
+      "success_rate": 0.746875,
+      "wrong_rate": 0.0,
+      "bpe": 0.14902170985433533,
+      "median_ms": 7.170199998654425,
+      "median_pre_ms": 1.3882999992347322,
+      "ci_low": 0.725,
+      "ci_high": 0.7708333333333334
+    },
+    {
+      "method": "local_norm",
+      "label": "固定局部补偿",
+      "n": 960,
+      "success_rate": 0.7510416666666667,
+      "wrong_rate": 0.0,
+      "bpe": 0.0511680433302047,
+      "median_ms": 7.926350001071114,
+      "median_pre_ms": 2.0895000016025733,
+      "ci_low": 0.7270833333333333,
+      "ci_high": 0.7739583333333333
+    },
+    {
+      "method": "proposed",
+      "label": "结构评分方法",
+      "n": 960,
+      "success_rate": 0.7833333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.028475160141090104,
+      "median_ms": 36.487950001173886,
+      "median_pre_ms": 30.003349998878548,
+      "ci_low": 0.7635416666666667,
+      "ci_high": 0.8020833333333334
+    },
+    {
+      "method": "no_local",
+      "label": "去掉局部候选",
+      "n": 960,
+      "success_rate": 0.7927083333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.008978265622946291,
+      "median_ms": 24.265449999802513,
+      "median_pre_ms": 18.186200002674013,
+      "ci_low": 0.7760416666666666,
+      "ci_high": 0.809375
+    },
+    {
+      "method": "no_guard",
+      "label": "去掉噪声保护",
+      "n": 960,
+      "success_rate": 0.765625,
+      "wrong_rate": 0.0,
+      "bpe": 0.06745439178857955,
+      "median_ms": 36.088749999180436,
+      "median_pre_ms": 29.88080000068294,
+      "ci_low": 0.74375,
+      "ci_high": 0.7875
+    }
+  ],
+  "by_family": [
+    {
+      "family": "clean",
+      "method": "raw",
+      "n": 60,
+      "success_rate": 1.0,
+      "wrong_rate": 0.0,
+      "bpe": 0.0,
+      "median_ms": 5.855549999978393,
+      "median_pre_ms": 0.007599999662488699
+    },
+    {
+      "family": "clean",
+      "method": "gamma",
+      "n": 60,
+      "success_rate": 1.0,
+      "wrong_rate": 0.0,
+      "bpe": 0.0,
+      "median_ms": 6.029149997630157,
+      "median_pre_ms": 0.46629999997094274
+    },
+    {
+      "family": "clean",
+      "method": "clahe",
+      "n": 60,
+      "success_rate": 1.0,
+      "wrong_rate": 0.0,
+      "bpe": 0.0,
+      "median_ms": 5.8505499982857145,
+      "median_pre_ms": 0.24139999732142314
+    },
+    {
+      "family": "clean",
+      "method": "sauvola",
+      "n": 60,
+      "success_rate": 1.0,
+      "wrong_rate": 0.0,
+      "bpe": 2.0230566087134577e-05,
+      "median_ms": 6.418199998734053,
+      "median_pre_ms": 0.44174999857204966
+    },
+    {
+      "family": "clean",
+      "method": "global_norm",
+      "n": 60,
+      "success_rate": 1.0,
+      "wrong_rate": 0.0,
+      "bpe": 0.0,
+      "median_ms": 6.789549999666633,
+      "median_pre_ms": 0.9471000012126751
+    },
+    {
+      "family": "clean",
+      "method": "local_norm",
+      "n": 60,
+      "success_rate": 1.0,
+      "wrong_rate": 0.0,
+      "bpe": 0.0,
+      "median_ms": 7.47264999881736,
+      "median_pre_ms": 1.5591000010317657
+    },
+    {
+      "family": "clean",
+      "method": "proposed",
+      "n": 60,
+      "success_rate": 1.0,
+      "wrong_rate": 0.0,
+      "bpe": 1.2726178906936923e-05,
+      "median_ms": 32.70614999928512,
+      "median_pre_ms": 26.082500004122267
+    },
+    {
+      "family": "clean",
+      "method": "no_local",
+      "n": 60,
+      "success_rate": 1.0,
+      "wrong_rate": 0.0,
+      "bpe": 1.2726178906936923e-05,
+      "median_ms": 25.322450001112884,
+      "median_pre_ms": 19.157750000886153
+    },
+    {
+      "family": "clean",
+      "method": "no_guard",
+      "n": 60,
+      "success_rate": 0.9833333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.12573822446300773,
+      "median_ms": 33.391249999112915,
+      "median_pre_ms": 26.584399998682784
+    },
+    {
+      "family": "dim",
+      "method": "raw",
+      "n": 180,
+      "success_rate": 0.6388888888888888,
+      "wrong_rate": 0.0,
+      "bpe": 0.5,
+      "median_ms": 5.429950004327111,
+      "median_pre_ms": 0.007599999662488699
+    },
+    {
+      "family": "dim",
+      "method": "gamma",
+      "n": 180,
+      "success_rate": 0.6,
+      "wrong_rate": 0.0,
+      "bpe": 0.5,
+      "median_ms": 5.855400002474198,
+      "median_pre_ms": 0.4636000012396835
+    },
+    {
+      "family": "dim",
+      "method": "clahe",
+      "n": 180,
+      "success_rate": 0.6,
+      "wrong_rate": 0.0,
+      "bpe": 0.4789625899872844,
+      "median_ms": 5.692299997463124,
+      "median_pre_ms": 0.19470000188448466
+    },
+    {
+      "family": "dim",
+      "method": "sauvola",
+      "n": 180,
+      "success_rate": 0.6777777777777778,
+      "wrong_rate": 0.0,
+      "bpe": 0.013926393985673958,
+      "median_ms": 5.666500001098029,
+      "median_pre_ms": 0.4119499972148333
+    },
+    {
+      "family": "dim",
+      "method": "global_norm",
+      "n": 180,
+      "success_rate": 0.7222222222222222,
+      "wrong_rate": 0.0,
+      "bpe": 0.0036209610378361563,
+      "median_ms": 7.314949998544762,
+      "median_pre_ms": 1.506550001067808
+    },
+    {
+      "family": "dim",
+      "method": "local_norm",
+      "n": 180,
+      "success_rate": 0.6888888888888889,
+      "wrong_rate": 0.0,
+      "bpe": 0.027845679198634333,
+      "median_ms": 7.86330000119051,
+      "median_pre_ms": 2.1556499996222556
+    },
+    {
+      "family": "dim",
+      "method": "proposed",
+      "n": 180,
+      "success_rate": 0.7055555555555556,
+      "wrong_rate": 0.0,
+      "bpe": 0.018964619512057343,
+      "median_ms": 38.150349999341415,
+      "median_pre_ms": 31.809449999855133
+    },
+    {
+      "family": "dim",
+      "method": "no_local",
+      "n": 180,
+      "success_rate": 0.7222222222222222,
+      "wrong_rate": 0.0,
+      "bpe": 0.003636001067453445,
+      "median_ms": 25.51485000003595,
+      "median_pre_ms": 18.552199999248842
+    },
+    {
+      "family": "dim",
+      "method": "no_guard",
+      "n": 180,
+      "success_rate": 0.6888888888888889,
+      "wrong_rate": 0.0,
+      "bpe": 0.10763189392088748,
+      "median_ms": 39.30365000269376,
+      "median_pre_ms": 33.24350000184495
+    },
+    {
+      "family": "linear",
+      "method": "raw",
+      "n": 180,
+      "success_rate": 0.8555555555555555,
+      "wrong_rate": 0.0,
+      "bpe": 0.30970170192401797,
+      "median_ms": 5.797600002551917,
+      "median_pre_ms": 0.008299997716676444
+    },
+    {
+      "family": "linear",
+      "method": "gamma",
+      "n": 180,
+      "success_rate": 0.8111111111111111,
+      "wrong_rate": 0.0,
+      "bpe": 0.2478050391336263,
+      "median_ms": 6.012999998347368,
+      "median_pre_ms": 0.445850000687642
+    },
+    {
+      "family": "linear",
+      "method": "clahe",
+      "n": 180,
+      "success_rate": 0.7833333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.2604053638826943,
+      "median_ms": 5.89340000442462,
+      "median_pre_ms": 0.19314999735797755
+    },
+    {
+      "family": "linear",
+      "method": "sauvola",
+      "n": 180,
+      "success_rate": 0.8833333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.0035203793745074924,
+      "median_ms": 6.028100000548875,
+      "median_pre_ms": 0.4062999978486914
+    },
+    {
+      "family": "linear",
+      "method": "global_norm",
+      "n": 180,
+      "success_rate": 0.9166666666666666,
+      "wrong_rate": 0.0,
+      "bpe": 0.2115402813134118,
+      "median_ms": 7.415599997329991,
+      "median_pre_ms": 1.3383000004978385
+    },
+    {
+      "family": "linear",
+      "method": "local_norm",
+      "n": 180,
+      "success_rate": 0.8888888888888888,
+      "wrong_rate": 0.0,
+      "bpe": 0.04323155424861876,
+      "median_ms": 8.011399997485569,
+      "median_pre_ms": 2.137449995643692
+    },
+    {
+      "family": "linear",
+      "method": "proposed",
+      "n": 180,
+      "success_rate": 0.8888888888888888,
+      "wrong_rate": 0.0,
+      "bpe": 0.043519284802059396,
+      "median_ms": 39.10534999886295,
+      "median_pre_ms": 32.283050004480174
+    },
+    {
+      "family": "linear",
+      "method": "no_local",
+      "n": 180,
+      "success_rate": 0.8833333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.006131039393840728,
+      "median_ms": 24.496850001014536,
+      "median_pre_ms": 18.285299996932736
+    },
+    {
+      "family": "linear",
+      "method": "no_guard",
+      "n": 180,
+      "success_rate": 0.8777777777777778,
+      "wrong_rate": 0.0,
+      "bpe": 0.06969001136667359,
+      "median_ms": 37.81380000145873,
+      "median_pre_ms": 31.251849999534898
+    },
+    {
+      "family": "spot",
+      "method": "raw",
+      "n": 180,
+      "success_rate": 0.9055555555555556,
+      "wrong_rate": 0.0,
+      "bpe": 0.15705540570934448,
+      "median_ms": 5.826899996463908,
+      "median_pre_ms": 0.007700000423938036
+    },
+    {
+      "family": "spot",
+      "method": "gamma",
+      "n": 180,
+      "success_rate": 0.8833333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.1073994572370954,
+      "median_ms": 6.264250001549954,
+      "median_pre_ms": 0.45525000314228237
+    },
+    {
+      "family": "spot",
+      "method": "clahe",
+      "n": 180,
+      "success_rate": 0.8833333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.11765989205081771,
+      "median_ms": 6.0991500031377655,
+      "median_pre_ms": 0.19234999854234047
+    },
+    {
+      "family": "spot",
+      "method": "sauvola",
+      "n": 180,
+      "success_rate": 0.9111111111111111,
+      "wrong_rate": 0.0,
+      "bpe": 0.0011374686100356348,
+      "median_ms": 6.1825499979022425,
+      "median_pre_ms": 0.38560000029974617
+    },
+    {
+      "family": "spot",
+      "method": "global_norm",
+      "n": 180,
+      "success_rate": 0.9166666666666666,
+      "wrong_rate": 0.0,
+      "bpe": 0.10976299155948294,
+      "median_ms": 7.167199997638818,
+      "median_pre_ms": 1.3365500017243903
+    },
+    {
+      "family": "spot",
+      "method": "local_norm",
+      "n": 180,
+      "success_rate": 0.8944444444444445,
+      "wrong_rate": 0.0,
+      "bpe": 0.008381226128814994,
+      "median_ms": 8.271849997981917,
+      "median_pre_ms": 2.094899999065092
+    },
+    {
+      "family": "spot",
+      "method": "proposed",
+      "n": 180,
+      "success_rate": 0.9277777777777778,
+      "wrong_rate": 0.0,
+      "bpe": 0.005480704283431531,
+      "median_ms": 33.58624999600579,
+      "median_pre_ms": 26.74019999903976
+    },
+    {
+      "family": "spot",
+      "method": "no_local",
+      "n": 180,
+      "success_rate": 0.9111111111111111,
+      "wrong_rate": 0.0,
+      "bpe": 0.0011374686100356348,
+      "median_ms": 23.18320000267704,
+      "median_pre_ms": 17.04384999902686
+    },
+    {
+      "family": "spot",
+      "method": "no_guard",
+      "n": 180,
+      "success_rate": 0.8888888888888888,
+      "wrong_rate": 0.0,
+      "bpe": 0.0162128044917883,
+      "median_ms": 33.11250000115251,
+      "median_pre_ms": 26.25745000113966
+    },
+    {
+      "family": "step",
+      "method": "raw",
+      "n": 180,
+      "success_rate": 0.5277777777777778,
+      "wrong_rate": 0.0,
+      "bpe": 0.24975282076612276,
+      "median_ms": 5.542699997022282,
+      "median_pre_ms": 0.00809999619377777
+    },
+    {
+      "family": "step",
+      "method": "gamma",
+      "n": 180,
+      "success_rate": 0.5555555555555556,
+      "wrong_rate": 0.0,
+      "bpe": 0.24447905604837722,
+      "median_ms": 5.880299999262206,
+      "median_pre_ms": 0.48130000141100027
+    },
+    {
+      "family": "step",
+      "method": "clahe",
+      "n": 180,
+      "success_rate": 0.5333333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.24554519615992976,
+      "median_ms": 5.595850001554936,
+      "median_pre_ms": 0.20204999964335002
+    },
+    {
+      "family": "step",
+      "method": "sauvola",
+      "n": 180,
+      "success_rate": 0.6166666666666667,
+      "wrong_rate": 0.0,
+      "bpe": 0.02628469256136665,
+      "median_ms": 5.98195000202395,
+      "median_pre_ms": 0.3931499959435314
+    },
+    {
+      "family": "step",
+      "method": "global_norm",
+      "n": 180,
+      "success_rate": 0.5055555555555555,
+      "wrong_rate": 0.0,
+      "bpe": 0.24854135258572313,
+      "median_ms": 6.85795000026701,
+      "median_pre_ms": 1.4303499992820434
+    },
+    {
+      "family": "step",
+      "method": "local_norm",
+      "n": 180,
+      "success_rate": 0.5277777777777778,
+      "wrong_rate": 0.0,
+      "bpe": 0.07260007928690239,
+      "median_ms": 7.580350000353064,
+      "median_pre_ms": 2.1280500004650094
+    },
+    {
+      "family": "step",
+      "method": "proposed",
+      "n": 180,
+      "success_rate": 0.5833333333333334,
+      "wrong_rate": 0.0,
+      "bpe": 0.04593688060523896,
+      "median_ms": 37.09849999722792,
+      "median_pre_ms": 31.803000001673354
+    },
+    {
+      "family": "step",
+      "method": "no_local",
+      "n": 180,
+      "success_rate": 0.6166666666666667,
+      "wrong_rate": 0.0,
+      "bpe": 0.027036213229238118,
+      "median_ms": 24.351650001335656,
+      "median_pre_ms": 18.48394999615266
+    },
+    {
+      "family": "step",
+      "method": "no_guard",
+      "n": 180,
+      "success_rate": 0.5666666666666667,
+      "wrong_rate": 0.0,
+      "bpe": 0.08727536023074842,
+      "median_ms": 39.11840000000666,
+      "median_pre_ms": 32.72695000123349
+    },
+    {
+      "family": "wave",
+      "method": "raw",
+      "n": 180,
+      "success_rate": 0.6388888888888888,
+      "wrong_rate": 0.0,
+      "bpe": 0.2369778294584706,
+      "median_ms": 5.900699998164782,
+      "median_pre_ms": 0.008250000973930582
+    },
+    {
+      "family": "wave",
+      "method": "gamma",
+      "n": 180,
+      "success_rate": 0.6722222222222223,
+      "wrong_rate": 0.0,
+      "bpe": 0.2010176794817686,
+      "median_ms": 6.132200000138255,
+      "median_pre_ms": 0.46174999806680717
+    },
+    {
+      "family": "wave",
+      "method": "clahe",
+      "n": 180,
+      "success_rate": 0.6333333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.20783580141416755,
+      "median_ms": 6.113399995228974,
+      "median_pre_ms": 0.20480000239331275
+    },
+    {
+      "family": "wave",
+      "method": "sauvola",
+      "n": 180,
+      "success_rate": 0.7611111111111111,
+      "wrong_rate": 0.0,
+      "bpe": 0.009939118962176653,
+      "median_ms": 6.132000002253335,
+      "median_pre_ms": 0.43420000292826444
+    },
+    {
+      "family": "wave",
+      "method": "global_norm",
+      "n": 180,
+      "success_rate": 0.5888888888888889,
+      "wrong_rate": 0.0,
+      "bpe": 0.22131686606000112,
+      "median_ms": 7.427099997585174,
+      "median_pre_ms": 1.3957500013930257
+    },
+    {
+      "family": "wave",
+      "method": "local_norm",
+      "n": 180,
+      "success_rate": 0.6722222222222223,
+      "wrong_rate": 0.0,
+      "bpe": 0.12083769223145456,
+      "median_ms": 8.09714999559219,
+      "median_pre_ms": 2.078450001135934
+    },
+    {
+      "family": "wave",
+      "method": "proposed",
+      "n": 180,
+      "success_rate": 0.7388888888888889,
+      "wrong_rate": 0.0,
+      "bpe": 0.03796178949005767,
+      "median_ms": 35.822849997202866,
+      "median_pre_ms": 29.726899996603606
+    },
+    {
+      "family": "wave",
+      "method": "no_local",
+      "n": 180,
+      "success_rate": 0.7611111111111111,
+      "wrong_rate": 0.0,
+      "bpe": 0.009939118962176653,
+      "median_ms": 23.876049999671523,
+      "median_pre_ms": 17.820899996877415
+    },
+    {
+      "family": "wave",
+      "method": "no_guard",
+      "n": 180,
+      "success_rate": 0.7333333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.03703394470799057,
+      "median_ms": 34.3257500026084,
+      "median_pre_ms": 28.107900001486996
+    }
+  ],
+  "paired": [
+    {
+      "baseline": "raw",
+      "difference": 0.05208333333333337,
+      "ci_low": 0.03020833333333328,
+      "ci_high": 0.07500000000000007,
+      "rescued": 72,
+      "harmed": 22
+    },
+    {
+      "baseline": "gamma",
+      "difference": 0.060416666666666674,
+      "ci_low": 0.03645833333333337,
+      "ci_high": 0.0854166666666667,
+      "rescued": 82,
+      "harmed": 24
+    },
+    {
+      "baseline": "clahe",
+      "difference": 0.07708333333333328,
+      "ci_low": 0.05104166666666665,
+      "ci_high": 0.10416666666666663,
+      "rescued": 99,
+      "harmed": 25
+    },
+    {
+      "baseline": "sauvola",
+      "difference": -0.0010416666666667185,
+      "ci_low": -0.015625,
+      "ci_high": 0.014583333333333282,
+      "rescued": 29,
+      "harmed": 30
+    },
+    {
+      "baseline": "global_norm",
+      "difference": 0.03645833333333337,
+      "ci_low": 0.019765624999999988,
+      "ci_high": 0.054166666666666696,
+      "rescued": 63,
+      "harmed": 28
+    },
+    {
+      "baseline": "local_norm",
+      "difference": 0.03229166666666661,
+      "ci_low": 0.015625,
+      "ci_high": 0.052109374999999895,
+      "rescued": 43,
+      "harmed": 12
+    },
+    {
+      "baseline": "no_local",
+      "difference": -0.009375000000000022,
+      "ci_low": -0.023958333333333304,
+      "ci_high": 0.005208333333333259,
+      "rescued": 23,
+      "harmed": 32
+    },
+    {
+      "baseline": "no_guard",
+      "difference": 0.017708333333333326,
+      "ci_low": 0.006249999999999978,
+      "ci_high": 0.03125,
+      "rescued": 22,
+      "harmed": 5
+    }
+  ],
+  "selection": {
+    "raw": 59,
+    "global": 120,
+    "local": 435,
+    "sauvola": 346
+  },
+  "qr_count": 60,
+  "image_count": 960,
+  "bootstrap": "2000 paired resamples of original QR identifiers, seed 91027",
+  "parameters": {
+    "parameters": {
+      "tile_fraction": 0.12,
+      "low": 0.1,
+      "high": 0.9,
+      "noise_scale": 4.0,
+      "min_span": 0.025,
+      "gamma": 0.775,
+      "clahe_clip": 1.0,
+      "clahe_grid": 12,
+      "sauvola_window": 25,
+      "sauvola_k": 0.3
+    },
+    "manifest_sha256": "f78c6db0f31a28db8d205ec4893d17f497caa189f568ed253227d70e3bc7352b",
+    "selection": "development decode rate, then balanced pixel error, then candidate index",
+    "created": "2026-12-19T12:44:17.594848",
+    "development_qr_count": 20,
+    "algorithm": "pattern_guided_selection_v2",
+    "code_sha256": {
+      "qrshadow\\data.py": "37e01d2c205512601b1f7e9d2841d9ce739682b75524df4893441a32f7ca9595",
+      "qrshadow\\experiment.py": "e5d0dbc9dd65b9e8428cacff39eb6b7b85fabc495c0b9e770727f0a4d475a4d3",
+      "qrshadow\\files.py": "ef87a18ddcba53abbce68e8243d036e4cfb5ad9a5e3c32dfc6d5eb1b991a573a",
+      "qrshadow\\methods.py": "33e789ef1202e85973037a21d559cbf8d002f8de2f715369a227ff9f5347a1fb",
+      "qrshadow\\structure.py": "bf26bb4dd2c49134d7b8f7372bb73e9053d6e4a6d1f4637dd7d1153dbb9cd32b",
+      "qrshadow\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    }
+  }
+}

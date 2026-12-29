@@ -1,0 +1,81 @@
+{
+  "n": 960,
+  "selected_correct": 752,
+  "selection_miss": 55,
+  "all_failed": 153,
+  "union_correct": 807,
+  "available_rescues": 105,
+  "unique_candidate_success": {
+    "sauvola": 30,
+    "global_norm": 9,
+    "local_norm": 8,
+    "raw": 4
+  },
+  "selected_groups": [
+    {
+      "candidate": "raw",
+      "chosen": 59,
+      "correct": 59,
+      "avoidable_miss": 0,
+      "all_failed": 0
+    },
+    {
+      "candidate": "global",
+      "chosen": 120,
+      "correct": 108,
+      "avoidable_miss": 0,
+      "all_failed": 12
+    },
+    {
+      "candidate": "sauvola",
+      "chosen": 346,
+      "correct": 284,
+      "avoidable_miss": 15,
+      "all_failed": 47
+    },
+    {
+      "candidate": "local",
+      "chosen": 435,
+      "correct": 301,
+      "avoidable_miss": 40,
+      "all_failed": 94
+    }
+  ],
+  "margin_bins": [
+    {
+      "lower": 0,
+      "upper": 0.1,
+      "n": 657,
+      "correct": 589,
+      "selection_miss": 22
+    },
+    {
+      "lower": 0.1,
+      "upper": 0.3,
+      "n": 93,
+      "correct": 54,
+      "selection_miss": 10
+    },
+    {
+      "lower": 0.3,
+      "upper": 0.6,
+      "n": 118,
+      "correct": 56,
+      "selection_miss": 16
+    },
+    {
+      "lower": 0.6,
+      "upper": 1,
+      "n": 92,
+      "correct": 53,
+      "selection_miss": 7
+    }
+  ],
+  "development_profile_mean_ms": {
+    "candidate_ms": 4.654755384595214,
+    "scoring_ms": 30.85520423071732,
+    "total_ms": 35.50995961531253
+  },
+  "test_csv_sha256": "fa749e59d3455453c4ac61a74bce3bcd92622e0f45aa2f869b7488cc0e4d3848",
+  "interpretation": "Union uses known outcomes for diagnosis only; it is not an executable method or an additional test result."
+}

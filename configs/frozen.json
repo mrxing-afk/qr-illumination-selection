@@ -1,0 +1,27 @@
+{
+  "parameters": {
+    "tile_fraction": 0.12,
+    "low": 0.1,
+    "high": 0.9,
+    "noise_scale": 4.0,
+    "min_span": 0.025,
+    "gamma": 0.775,
+    "clahe_clip": 1.0,
+    "clahe_grid": 12,
+    "sauvola_window": 25,
+    "sauvola_k": 0.3
+  },
+  "manifest_sha256": "f78c6db0f31a28db8d205ec4893d17f497caa189f568ed253227d70e3bc7352b",
+  "selection": "development decode rate, then balanced pixel error, then candidate index",
+  "created": "2026-12-19T12:44:17.594848",
+  "development_qr_count": 20,
+  "algorithm": "pattern_guided_selection_v2",
+  "code_sha256": {
+    "qrshadow\\data.py": "37e01d2c205512601b1f7e9d2841d9ce739682b75524df4893441a32f7ca9595",
+    "qrshadow\\experiment.py": "e5d0dbc9dd65b9e8428cacff39eb6b7b85fabc495c0b9e770727f0a4d475a4d3",
+    "qrshadow\\files.py": "ef87a18ddcba53abbce68e8243d036e4cfb5ad9a5e3c32dfc6d5eb1b991a573a",
+    "qrshadow\\methods.py": "33e789ef1202e85973037a21d559cbf8d002f8de2f715369a227ff9f5347a1fb",
+    "qrshadow\\structure.py": "bf26bb4dd2c49134d7b8f7372bb73e9053d6e4a6d1f4637dd7d1153dbb9cd32b",
+    "qrshadow\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  }
+}
