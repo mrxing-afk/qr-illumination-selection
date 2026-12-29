@@ -16,7 +16,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe demo_app.py
 ```
 
-`demo.py` 可生成单图对比。PyCharm 打开项目后，可选“交互演示”“完整实验”或“评分加速对比”。无需训练、GPU 或模型权重。
+`demo.py` 可生成单图对比。PyCharm 打开项目后，可选“交互演示”“完整实验”或“评分加速对比”。核对报告数字可选“补充实验核验”。无需训练、GPU 或模型权重。
 
 ## 实验结果
 
@@ -25,7 +25,56 @@ python -m venv .venv
 - [方法对照](results/test/summary.csv)与[逐图结果](results/test/per_image.csv)
 - [候选误选分析](results/diagnostics/summary.json)与[评分加速对照](results/diagnostics/scoring_benchmark.json)
 
-`verify_results.py` 核对原始实验记录。运行 `run_experiment.py --stage test` 可重新评价冻结参数，重跑会更新本地计时。
+`verify_results.py` 核对原始实验记录。运行 `run_experiment.py --stage test` 可重新评价冻结参数，重跑会更新本地计时和逐图记录。建议在单独的工作副本中重跑。
+
+## 如何复核报告
+
+以下命令在仓库根目录运行。默认只使用随仓库提供的合成数据和逐图记录。
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests
+.\.venv\Scripts\python.exe check_supplement.py
+```
+
+第二条命令核对 8,640 条解码记录、最终调参结果和配对统计。它按原始二维码抽样 2,000 次，种子为 91027。每次保留同一码在相应等级下的全部图像。结果写入 [分级统计](results/review/paired_by_level.json)。其中 `correct` 先列完整方法，再列对照方法。差值和区间的单位为百分点。
+
+### 第 4.2 节　开发集选参
+
+[早期参数搜索](results/development/tuning.json) 记录了基线调参和早期试验。复核表 2 的选图器时使用 [最终九组记录](results/development/selector_tuning.json) 和 [冻结参数](configs/frozen.json)。固定 Sauvola 窗口宽度 25、系数 0.3 后，每组使用相同的 260 幅开发图。表中数字为读对的幅数。
+
+| 图块边长占短边比例 | λ = 2 | λ = 3 | λ = 4 |
+|---|---:|---:|---:|
+| 0.12 | 214 | 214 | **215** |
+| 0.18 | 210 | 210 | 210 |
+| 0.24 | 209 | 209 | 209 |
+
+要从图像重新计算这九组结果，可运行以下命令。它逐组检查正确率、错误解码率和平衡像素错误率，保留原来的冻结参数和测试记录。
+
+```powershell
+.\.venv\Scripts\python.exe check_supplement.py --replay-tuning
+```
+
+### 第 5.2 节　分级比较
+
+| 退化程度 | 图像数 | 完整方法读对 | Sauvola 读对 | 相差幅数 |
+|---|---:|---:|---:|---:|
+| 清晰 | 60 | 60 | 60 | 0 |
+| 轻度 | 300 | 295 | 300 | −5 |
+| 中度 | 300 | 277 | 286 | −9 |
+| 重度 | 300 | 120 | 107 | +13 |
+| 合计 | 960 | 752 | 753 | −1 |
+
+重度组相差 4.33 个百分点，配对 95% 区间为 [0.00, 8.67] 个百分点。这是事后分组比较，不能据此断定完整方法在重度退化下稳定占优。
+
+### 第 5.6 节　可选的翻拍对照
+
+原始翻拍照片及编码内容未公开。可用自己的同码亮、暗两张裁剪图检验流程。保留二维码静区，将文件放在 `results/phone_examples/` 下，命名为 `bright_input.png` 和 `dark_input.png`。同目录的 `summary.json` 使用 UTF-8 编码，填写两张图共同的原始文本，例如 `{"ground_truth":"EXAMPLE123"}`。
+
+```powershell
+.\.venv\Scripts\python.exe check_supplement.py --phone
+```
+
+原尺寸的四候选评分和解码判断写入同目录的 `candidate_check.json`。随后在原尺寸、430×430、256×256 下分别测试 25、41、65 像素的 Sauvola 窗口，固定 k = 0.3。18 次结果写入本机的 `results/phone_examples/window_check.json`。更换照片会改变结果，翻拍对照不计入 960 幅正式测试图。
 
 ## 实现来源
 

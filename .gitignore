@@ -10,3 +10,9 @@ paper/*.docx
 paper/*.pdf
 paper/*checks.json
 results/demo/
+
+results/phone_examples/
+results/review/preflight.json
+results/review/test-*/
+results/*_environment.json
+results/test/source_at_test.zip

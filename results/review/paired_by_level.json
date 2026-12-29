@@ -1,0 +1,310 @@
+[
+  {
+    "level": null,
+    "baseline": "raw",
+    "n": 960,
+    "correct": [
+      752,
+      702
+    ],
+    "rescued": 72,
+    "harmed": 22,
+    "delta_pp": 5.208333333333334,
+    "paired95_pp": [
+      3.0208333333333335,
+      7.5
+    ],
+    "ids_win_tie_loss": [
+      33,
+      18,
+      9
+    ],
+    "none_correct": 153
+  },
+  {
+    "level": null,
+    "baseline": "gamma",
+    "n": 960,
+    "correct": [
+      752,
+      694
+    ],
+    "rescued": 82,
+    "harmed": 24,
+    "delta_pp": 6.041666666666667,
+    "paired95_pp": [
+      3.6458333333333335,
+      8.541666666666666
+    ],
+    "ids_win_tie_loss": [
+      36,
+      15,
+      9
+    ],
+    "none_correct": 153
+  },
+  {
+    "level": null,
+    "baseline": "clahe",
+    "n": 960,
+    "correct": [
+      752,
+      678
+    ],
+    "rescued": 99,
+    "harmed": 25,
+    "delta_pp": 7.708333333333334,
+    "paired95_pp": [
+      5.104166666666667,
+      10.416666666666668
+    ],
+    "ids_win_tie_loss": [
+      38,
+      13,
+      9
+    ],
+    "none_correct": 153
+  },
+  {
+    "level": null,
+    "baseline": "sauvola",
+    "n": 960,
+    "correct": [
+      752,
+      753
+    ],
+    "rescued": 29,
+    "harmed": 30,
+    "delta_pp": -0.10416666666666667,
+    "paired95_pp": [
+      -1.5625,
+      1.4583333333333333
+    ],
+    "ids_win_tie_loss": [
+      19,
+      25,
+      16
+    ],
+    "none_correct": 153
+  },
+  {
+    "level": null,
+    "baseline": "global_norm",
+    "n": 960,
+    "correct": [
+      752,
+      717
+    ],
+    "rescued": 63,
+    "harmed": 28,
+    "delta_pp": 3.6458333333333335,
+    "paired95_pp": [
+      1.9765625000000002,
+      5.416666666666667
+    ],
+    "ids_win_tie_loss": [
+      29,
+      22,
+      9
+    ],
+    "none_correct": 153
+  },
+  {
+    "level": null,
+    "baseline": "local_norm",
+    "n": 960,
+    "correct": [
+      752,
+      721
+    ],
+    "rescued": 43,
+    "harmed": 12,
+    "delta_pp": 3.229166666666667,
+    "paired95_pp": [
+      1.5625,
+      5.210937499999986
+    ],
+    "ids_win_tie_loss": [
+      25,
+      27,
+      8
+    ],
+    "none_correct": 153
+  },
+  {
+    "level": null,
+    "baseline": "no_local",
+    "n": 960,
+    "correct": [
+      752,
+      761
+    ],
+    "rescued": 23,
+    "harmed": 32,
+    "delta_pp": -0.9375,
+    "paired95_pp": [
+      -2.3958333333333335,
+      0.5208333333333333
+    ],
+    "ids_win_tie_loss": [
+      15,
+      24,
+      21
+    ],
+    "none_correct": 153
+  },
+  {
+    "level": null,
+    "baseline": "no_guard",
+    "n": 960,
+    "correct": [
+      752,
+      735
+    ],
+    "rescued": 22,
+    "harmed": 5,
+    "delta_pp": 1.7708333333333333,
+    "paired95_pp": [
+      0.625,
+      3.125
+    ],
+    "ids_win_tie_loss": [
+      13,
+      45,
+      2
+    ],
+    "none_correct": 153
+  },
+  {
+    "level": 1,
+    "baseline": "raw",
+    "n": 300,
+    "correct": [
+      295,
+      298
+    ],
+    "rescued": 2,
+    "harmed": 5,
+    "delta_pp": -1.0,
+    "paired95_pp": [
+      -2.666666666666667,
+      0.6666666666666667
+    ],
+    "ids_win_tie_loss": [
+      2,
+      53,
+      5
+    ],
+    "none_correct": 0
+  },
+  {
+    "level": 1,
+    "baseline": "sauvola",
+    "n": 300,
+    "correct": [
+      295,
+      300
+    ],
+    "rescued": 0,
+    "harmed": 5,
+    "delta_pp": -1.6666666666666667,
+    "paired95_pp": [
+      -3.0,
+      -0.33333333333333337
+    ],
+    "ids_win_tie_loss": [
+      0,
+      55,
+      5
+    ],
+    "none_correct": 0
+  },
+  {
+    "level": 2,
+    "baseline": "raw",
+    "n": 300,
+    "correct": [
+      277,
+      247
+    ],
+    "rescued": 37,
+    "harmed": 7,
+    "delta_pp": 10.0,
+    "paired95_pp": [
+      5.0,
+      15.0
+    ],
+    "ids_win_tie_loss": [
+      22,
+      32,
+      6
+    ],
+    "none_correct": 7
+  },
+  {
+    "level": 2,
+    "baseline": "sauvola",
+    "n": 300,
+    "correct": [
+      277,
+      286
+    ],
+    "rescued": 1,
+    "harmed": 10,
+    "delta_pp": -3.0,
+    "paired95_pp": [
+      -5.0,
+      -1.0
+    ],
+    "ids_win_tie_loss": [
+      1,
+      49,
+      10
+    ],
+    "none_correct": 7
+  },
+  {
+    "level": 3,
+    "baseline": "raw",
+    "n": 300,
+    "correct": [
+      120,
+      97
+    ],
+    "rescued": 33,
+    "harmed": 10,
+    "delta_pp": 7.666666666666666,
+    "paired95_pp": [
+      3.6666666666666665,
+      11.674999999999955
+    ],
+    "ids_win_tie_loss": [
+      23,
+      31,
+      6
+    ],
+    "none_correct": 146
+  },
+  {
+    "level": 3,
+    "baseline": "sauvola",
+    "n": 300,
+    "correct": [
+      120,
+      107
+    ],
+    "rescued": 28,
+    "harmed": 15,
+    "delta_pp": 4.333333333333334,
+    "paired95_pp": [
+      0.0,
+      8.666666666666668
+    ],
+    "ids_win_tie_loss": [
+      24,
+      25,
+      11
+    ],
+    "none_correct": 146
+  }
+]

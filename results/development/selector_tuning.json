@@ -1,0 +1,191 @@
+[
+  {
+    "candidate": 0,
+    "parameters": {
+      "tile_fraction": 0.12,
+      "low": 0.1,
+      "high": 0.9,
+      "noise_scale": 2.0,
+      "min_span": 0.025,
+      "gamma": 0.775,
+      "clahe_clip": 1.0,
+      "clahe_grid": 12,
+      "sauvola_window": 25,
+      "sauvola_k": 0.3
+    },
+    "n": 260,
+    "success_rate": 0.823076923076923,
+    "wrong_rate": 0.0,
+    "bpe": 0.026866617541587392,
+    "median_ms": 35.332400002516806,
+    "median_pre_ms": 28.785249996872153
+  },
+  {
+    "candidate": 1,
+    "parameters": {
+      "tile_fraction": 0.12,
+      "low": 0.1,
+      "high": 0.9,
+      "noise_scale": 3.0,
+      "min_span": 0.025,
+      "gamma": 0.775,
+      "clahe_clip": 1.0,
+      "clahe_grid": 12,
+      "sauvola_window": 25,
+      "sauvola_k": 0.3
+    },
+    "n": 260,
+    "success_rate": 0.823076923076923,
+    "wrong_rate": 0.0,
+    "bpe": 0.026866617541587392,
+    "median_ms": 37.51370000099996,
+    "median_pre_ms": 30.25079999861191
+  },
+  {
+    "candidate": 2,
+    "parameters": {
+      "tile_fraction": 0.12,
+      "low": 0.1,
+      "high": 0.9,
+      "noise_scale": 4.0,
+      "min_span": 0.025,
+      "gamma": 0.775,
+      "clahe_clip": 1.0,
+      "clahe_grid": 12,
+      "sauvola_window": 25,
+      "sauvola_k": 0.3
+    },
+    "n": 260,
+    "success_rate": 0.8269230769230769,
+    "wrong_rate": 0.0,
+    "bpe": 0.027337544765476316,
+    "median_ms": 37.08424999786075,
+    "median_pre_ms": 30.19029999995837
+  },
+  {
+    "candidate": 3,
+    "parameters": {
+      "tile_fraction": 0.18,
+      "low": 0.1,
+      "high": 0.9,
+      "noise_scale": 2.0,
+      "min_span": 0.025,
+      "gamma": 0.775,
+      "clahe_clip": 1.0,
+      "clahe_grid": 12,
+      "sauvola_window": 25,
+      "sauvola_k": 0.3
+    },
+    "n": 260,
+    "success_rate": 0.8076923076923077,
+    "wrong_rate": 0.0,
+    "bpe": 0.020800423650911438,
+    "median_ms": 33.991450000030454,
+    "median_pre_ms": 27.51699999862467
+  },
+  {
+    "candidate": 4,
+    "parameters": {
+      "tile_fraction": 0.18,
+      "low": 0.1,
+      "high": 0.9,
+      "noise_scale": 3.0,
+      "min_span": 0.025,
+      "gamma": 0.775,
+      "clahe_clip": 1.0,
+      "clahe_grid": 12,
+      "sauvola_window": 25,
+      "sauvola_k": 0.3
+    },
+    "n": 260,
+    "success_rate": 0.8076923076923077,
+    "wrong_rate": 0.0,
+    "bpe": 0.020800423650911438,
+    "median_ms": 34.861950000049546,
+    "median_pre_ms": 28.341900004306808
+  },
+  {
+    "candidate": 5,
+    "parameters": {
+      "tile_fraction": 0.18,
+      "low": 0.1,
+      "high": 0.9,
+      "noise_scale": 4.0,
+      "min_span": 0.025,
+      "gamma": 0.775,
+      "clahe_clip": 1.0,
+      "clahe_grid": 12,
+      "sauvola_window": 25,
+      "sauvola_k": 0.3
+    },
+    "n": 260,
+    "success_rate": 0.8076923076923077,
+    "wrong_rate": 0.0,
+    "bpe": 0.020842925717370682,
+    "median_ms": 33.850949999759905,
+    "median_pre_ms": 27.489000000059605
+  },
+  {
+    "candidate": 6,
+    "parameters": {
+      "tile_fraction": 0.24,
+      "low": 0.1,
+      "high": 0.9,
+      "noise_scale": 2.0,
+      "min_span": 0.025,
+      "gamma": 0.775,
+      "clahe_clip": 1.0,
+      "clahe_grid": 12,
+      "sauvola_window": 25,
+      "sauvola_k": 0.3
+    },
+    "n": 260,
+    "success_rate": 0.8038461538461539,
+    "wrong_rate": 0.0,
+    "bpe": 0.014052689138078842,
+    "median_ms": 35.60729999662726,
+    "median_pre_ms": 29.1057499962335
+  },
+  {
+    "candidate": 7,
+    "parameters": {
+      "tile_fraction": 0.24,
+      "low": 0.1,
+      "high": 0.9,
+      "noise_scale": 3.0,
+      "min_span": 0.025,
+      "gamma": 0.775,
+      "clahe_clip": 1.0,
+      "clahe_grid": 12,
+      "sauvola_window": 25,
+      "sauvola_k": 0.3
+    },
+    "n": 260,
+    "success_rate": 0.8038461538461539,
+    "wrong_rate": 0.0,
+    "bpe": 0.014052689138078842,
+    "median_ms": 33.01869999995688,
+    "median_pre_ms": 26.719400000729365
+  },
+  {
+    "candidate": 8,
+    "parameters": {
+      "tile_fraction": 0.24,
+      "low": 0.1,
+      "high": 0.9,
+      "noise_scale": 4.0,
+      "min_span": 0.025,
+      "gamma": 0.775,
+      "clahe_clip": 1.0,
+      "clahe_grid": 12,
+      "sauvola_window": 25,
+      "sauvola_k": 0.3
+    },
+    "n": 260,
+    "success_rate": 0.8038461538461539,
+    "wrong_rate": 0.0,
+    "bpe": 0.014052689138078842,
+    "median_ms": 32.797399999253685,
+    "median_pre_ms": 27.14650000052643
+  }
+]
