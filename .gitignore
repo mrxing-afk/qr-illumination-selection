@@ -16,3 +16,4 @@ results/review/preflight.json
 results/review/test-*/
 results/*_environment.json
 results/test/source_at_test.zip
+results/paper_comparison_replay/

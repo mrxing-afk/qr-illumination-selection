@@ -76,6 +76,25 @@ python -m venv .venv
 
 原尺寸的四候选评分和解码判断写入同目录的 `candidate_check.json`。随后在原尺寸、430×430、256×256 下分别测试 25、41、65 像素的 Sauvola 窗口，固定 k = 0.3。18 次结果写入本机的 `results/phone_examples/window_check.json`。更换照片会改变结果，翻拍对照不计入 960 幅正式测试图。
 
+### 第 5.7 节　论文方法对照
+
+`compare_paper.py` 按 Chen 等（2023）第 3 节独立实现动态光照均衡。在相同的 960 幅测试图上，四种方法均用同一 OpenCV 解码器。论文方法的窗口参数在 260 幅开发图上选定。测试中有 394 幅图使用了尺度回退规则。[论文原文](https://doi.org/10.3390/electronics12194134)
+
+| 方法 | 正确幅数 | 正确率 | 中位耗时 |
+|---|---:|---:|---:|
+| 直接解码 | 702 | 73.13% | 5.73 ms |
+| Sauvola | 753 | 78.44% | 5.88 ms |
+| Chen 等方法的实现 | 721 | 75.10% | 9.00 ms |
+| 结构选图 | 752 | 78.33% | 34.57 ms |
+
+波纹组中，结构选图比论文对照多读对 68 幅。其余 780 幅合计少读对 37 幅。分组统计、九组开发集参数、逐图结果和复现说明见[论文对照记录](results/paper_comparison/论文对照结果.md)。耗时含预处理与解码，为本轮重新测得的数据。
+
+```powershell
+.\.venv\Scripts\python.exe -B compare_paper.py --output results/paper_comparison_replay
+```
+
+PyCharm 中可运行“论文方法对照”。该配置将重跑数据写入 `results/paper_comparison_replay`。
+
 ## 实现来源
 
 `qrshadow/methods.py`、`qrshadow/structure.py` 和 `qrshadow/fast_structure.py` 实现补偿、选图和批量评分。OpenCV 用于基础图像运算和解码，qrcode 用于生成合法码图。参考文献、第三方工具及各模块来源见 [来源说明](references/来源说明.md)。

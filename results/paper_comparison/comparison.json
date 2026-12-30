@@ -1,0 +1,195 @@
+{
+  "paper": "https://doi.org/10.3390/electronics12194134",
+  "baseline": "chen2023_adapted",
+  "manifest_sha256": "f78c6db0f31a28db8d205ec4893d17f497caa189f568ed253227d70e3bc7352b",
+  "opencv": "4.11.0",
+  "development_images": 260,
+  "test_images": 960,
+  "test_code_ids": 60,
+  "reference_settings": {
+    "scale": 2.5,
+    "offset": 6
+  },
+  "reference_scale_fallback_count": 394,
+  "overall": {
+    "raw": {
+      "n": 960,
+      "success_rate": 0.73125,
+      "wrong_rate": 0.0,
+      "bpe": 0.27252895459836673,
+      "median_ms": 5.732500001613516,
+      "median_pre_ms": 0.005299996701069176,
+      "correct": 702
+    },
+    "sauvola": {
+      "n": 960,
+      "success_rate": 0.784375,
+      "wrong_rate": 0.0,
+      "bpe": 0.010277774440460519,
+      "median_ms": 5.876549999811687,
+      "median_pre_ms": 0.3586000020732172,
+      "correct": 753
+    },
+    "proposed": {
+      "n": 960,
+      "success_rate": 0.7833333333333333,
+      "wrong_rate": 0.0,
+      "bpe": 0.028475160141090104,
+      "median_ms": 34.56884999832255,
+      "median_pre_ms": 28.443250001146225,
+      "correct": 752
+    },
+    "chen2023_adapted": {
+      "n": 960,
+      "success_rate": 0.7510416666666667,
+      "wrong_rate": 0.0,
+      "bpe": 0.03872834676546465,
+      "median_ms": 8.997199998702854,
+      "median_pre_ms": 3.2490999983565416,
+      "correct": 721
+    }
+  },
+  "grouped": {
+    "family": {
+      "clean": {
+        "n": 60,
+        "raw": 60,
+        "sauvola": 60,
+        "proposed": 60,
+        "chen2023_adapted": 60
+      },
+      "dim": {
+        "n": 180,
+        "raw": 115,
+        "sauvola": 122,
+        "proposed": 127,
+        "chen2023_adapted": 130
+      },
+      "linear": {
+        "n": 180,
+        "raw": 154,
+        "sauvola": 159,
+        "proposed": 160,
+        "chen2023_adapted": 173
+      },
+      "spot": {
+        "n": 180,
+        "raw": 163,
+        "sauvola": 164,
+        "proposed": 167,
+        "chen2023_adapted": 170
+      },
+      "step": {
+        "n": 180,
+        "raw": 95,
+        "sauvola": 111,
+        "proposed": 105,
+        "chen2023_adapted": 123
+      },
+      "wave": {
+        "n": 180,
+        "raw": 115,
+        "sauvola": 137,
+        "proposed": 133,
+        "chen2023_adapted": 65
+      }
+    },
+    "level": {
+      "0": {
+        "n": 60,
+        "raw": 60,
+        "sauvola": 60,
+        "proposed": 60,
+        "chen2023_adapted": 60
+      },
+      "1": {
+        "n": 300,
+        "raw": 298,
+        "sauvola": 300,
+        "proposed": 295,
+        "chen2023_adapted": 293
+      },
+      "2": {
+        "n": 300,
+        "raw": 247,
+        "sauvola": 286,
+        "proposed": 277,
+        "chen2023_adapted": 246
+      },
+      "3": {
+        "n": 300,
+        "raw": 97,
+        "sauvola": 107,
+        "proposed": 120,
+        "chen2023_adapted": 122
+      }
+    }
+  },
+  "paired_proposed_minus_baseline": {
+    "raw": {
+      "difference_pp": 5.208333333333334,
+      "ci95_pp": [
+        3.0208333333333335,
+        7.5
+      ],
+      "proposed_only_correct": 72,
+      "baseline_only_correct": 22
+    },
+    "sauvola": {
+      "difference_pp": -0.10416666666666667,
+      "ci95_pp": [
+        -1.5625,
+        1.4583333333333333
+      ],
+      "proposed_only_correct": 29,
+      "baseline_only_correct": 30
+    },
+    "chen2023_adapted": {
+      "difference_pp": 3.229166666666667,
+      "ci95_pp": [
+        1.6666666666666667,
+        4.895833333333333
+      ],
+      "proposed_only_correct": 89,
+      "baseline_only_correct": 58
+    }
+  },
+  "wave_analysis": {
+    "wave": {
+      "n": 180,
+      "correct": {
+        "raw": 115,
+        "sauvola": 137,
+        "proposed": 133,
+        "chen2023_adapted": 65
+      },
+      "paired_proposed_minus_chen": {
+        "difference_pp": 37.77777777777778,
+        "ci95_pp": [
+          32.22222222222222,
+          43.333333333333336
+        ],
+        "proposed_only_correct": 72,
+        "baseline_only_correct": 4
+      }
+    },
+    "without_wave": {
+      "n": 780,
+      "correct": {
+        "raw": 587,
+        "sauvola": 616,
+        "proposed": 619,
+        "chen2023_adapted": 656
+      },
+      "paired_proposed_minus_chen": {
+        "difference_pp": -4.743589743589744,
+        "ci95_pp": [
+          -6.794871794871795,
+          -2.6923076923076925
+        ],
+        "proposed_only_correct": 17,
+        "baseline_only_correct": 54
+      }
+    }
+  }
+}
